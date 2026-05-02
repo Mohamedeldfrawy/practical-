@@ -1,0 +1,14 @@
+E:\desing pattern five\Factory\bin\Debug\net8.0\Factory.exe
+E:\desing pattern five\Factory\bin\Debug\net8.0\Factory.deps.json
+E:\desing pattern five\Factory\bin\Debug\net8.0\Factory.runtimeconfig.json
+E:\desing pattern five\Factory\bin\Debug\net8.0\Factory.dll
+E:\desing pattern five\Factory\bin\Debug\net8.0\Factory.pdb
+E:\desing pattern five\Factory\obj\Debug\net8.0\Factory.GeneratedMSBuildEditorConfig.editorconfig
+E:\desing pattern five\Factory\obj\Debug\net8.0\Factory.AssemblyInfoInputs.cache
+E:\desing pattern five\Factory\obj\Debug\net8.0\Factory.AssemblyInfo.cs
+E:\desing pattern five\Factory\obj\Debug\net8.0\Factory.csproj.CoreCompileInputs.cache
+E:\desing pattern five\Factory\obj\Debug\net8.0\Factory.dll
+E:\desing pattern five\Factory\obj\Debug\net8.0\refint\Factory.dll
+E:\desing pattern five\Factory\obj\Debug\net8.0\Factory.pdb
+E:\desing pattern five\Factory\obj\Debug\net8.0\Factory.genruntimeconfig.cache
+E:\desing pattern five\Factory\obj\Debug\net8.0\ref\Factory.dll

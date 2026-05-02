@@ -1,0 +1,14 @@
+E:\desing pattern five\Proxy\bin\Debug\net8.0\Proxy.exe
+E:\desing pattern five\Proxy\bin\Debug\net8.0\Proxy.deps.json
+E:\desing pattern five\Proxy\bin\Debug\net8.0\Proxy.runtimeconfig.json
+E:\desing pattern five\Proxy\bin\Debug\net8.0\Proxy.dll
+E:\desing pattern five\Proxy\bin\Debug\net8.0\Proxy.pdb
+E:\desing pattern five\Proxy\obj\Debug\net8.0\Proxy.GeneratedMSBuildEditorConfig.editorconfig
+E:\desing pattern five\Proxy\obj\Debug\net8.0\Proxy.AssemblyInfoInputs.cache
+E:\desing pattern five\Proxy\obj\Debug\net8.0\Proxy.AssemblyInfo.cs
+E:\desing pattern five\Proxy\obj\Debug\net8.0\Proxy.csproj.CoreCompileInputs.cache
+E:\desing pattern five\Proxy\obj\Debug\net8.0\Proxy.dll
+E:\desing pattern five\Proxy\obj\Debug\net8.0\refint\Proxy.dll
+E:\desing pattern five\Proxy\obj\Debug\net8.0\Proxy.pdb
+E:\desing pattern five\Proxy\obj\Debug\net8.0\Proxy.genruntimeconfig.cache
+E:\desing pattern five\Proxy\obj\Debug\net8.0\ref\Proxy.dll

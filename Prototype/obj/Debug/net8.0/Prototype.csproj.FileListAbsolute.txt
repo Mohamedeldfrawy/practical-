@@ -1,0 +1,14 @@
+E:\desing pattern five\Prototype\bin\Debug\net8.0\Prototype.exe
+E:\desing pattern five\Prototype\bin\Debug\net8.0\Prototype.deps.json
+E:\desing pattern five\Prototype\bin\Debug\net8.0\Prototype.runtimeconfig.json
+E:\desing pattern five\Prototype\bin\Debug\net8.0\Prototype.dll
+E:\desing pattern five\Prototype\bin\Debug\net8.0\Prototype.pdb
+E:\desing pattern five\Prototype\obj\Debug\net8.0\Prototype.GeneratedMSBuildEditorConfig.editorconfig
+E:\desing pattern five\Prototype\obj\Debug\net8.0\Prototype.AssemblyInfoInputs.cache
+E:\desing pattern five\Prototype\obj\Debug\net8.0\Prototype.AssemblyInfo.cs
+E:\desing pattern five\Prototype\obj\Debug\net8.0\Prototype.csproj.CoreCompileInputs.cache
+E:\desing pattern five\Prototype\obj\Debug\net8.0\Prototype.dll
+E:\desing pattern five\Prototype\obj\Debug\net8.0\refint\Prototype.dll
+E:\desing pattern five\Prototype\obj\Debug\net8.0\Prototype.pdb
+E:\desing pattern five\Prototype\obj\Debug\net8.0\Prototype.genruntimeconfig.cache
+E:\desing pattern five\Prototype\obj\Debug\net8.0\ref\Prototype.dll
